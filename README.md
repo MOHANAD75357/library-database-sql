@@ -35,7 +35,7 @@ Checked with PostgreSQL 19 through PGlite, not with a full server.
 
 This grew out of a databases lab at Bishop's University that was submitted as a group. I did the technical work on the exercises used here: views, transactions, constraints, a custom type, an index and roles.
 
-For this version, the table definitions and sample data were written from scratch, and automatic checks replaced the manual ones. I made this revision with help from an AI assistant.
+For this version, the table definitions and sample data were written from scratch, and automatic checks replaced the manual ones.
 
 ## Known limitations
 
